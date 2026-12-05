@@ -1,0 +1,78 @@
+{
+  "barnenavnelapper.no": {
+    "commit": "dd91c4b",
+    "sha256": "20a53d48eceffcd7299cc92438ef714bbe0443277a32cbf5acc09615c8d41a56"
+  },
+  "bastanamnlappar.se": {
+    "commit": "dd91c4b",
+    "sha256": "015845c76c48aa67a6e48060cb8297e3090df924e75821c0a78e8fc11d0568e7"
+  },
+  "bestepowerbank.no": {
+    "commit": "dd91c4b",
+    "sha256": "273861bd40cde3c7bf8783dbff610b2375460e2e1021074d1af8418a3ffd599b"
+  },
+  "besterobotklipper.no": {
+    "commit": "dd91c4b",
+    "sha256": "54b4df53327ac5245d7a1ee79ba9e7e912e8a2da3df782b5f9fa1a998bdba86c"
+  },
+  "besterobotstovsuger.no": {
+    "commit": "dd91c4b",
+    "sha256": "e5c58aef2975979843b25f4440a0591a7461c0c0b4f6f64575c323604b260581"
+  },
+  "bestetreningsutstyr.no": {
+    "commit": "dd91c4b",
+    "sha256": "8313d1adde25a4deb6a58c4f1d27ec7db94f6fcd4de2825b926953d49956a2de"
+  },
+  "bestetv.no": {
+    "commit": "dd91c4b",
+    "sha256": "7f08558565d9c8bae1aa13be7104de6ef979b8322462789e1b016c2755cd0ed2"
+  },
+  "bestitestbarnevogn.no": {
+    "commit": "dd91c4b",
+    "sha256": "dcb0e29ab4fd0065cc3012ea3a4efff4da0ef0c8a98af4c5bf987fffc75caa55"
+  },
+  "bestitestelsykkel.no": {
+    "commit": "dd91c4b",
+    "sha256": "39eabb6349a09a8239158d6ed7a4cc146b65c2c36f5bb6de0f29ff0c8fd61dd7"
+  },
+  "bestitestgamingpc.no": {
+    "commit": "dd91c4b",
+    "sha256": "ab3562433cd7d080fbbd3c5cd555bb108623bff6fa46c4168e3726f28dd51c63"
+  },
+  "bilstolbarn.no": {
+    "commit": "dd91c4b",
+    "sha256": "629ac908ed2dbc15ad6e9b0bd0b9e66228aae07b6d41cf56eae746d1a3df689f"
+  },
+  "dokumenterteffekt.no": {
+    "commit": "dd91c4b",
+    "sha256": "1efc890af562ef1a41387406c6e39304dc3e66d4e51d406f5435b7950e4377ef"
+  },
+  "godsnakk.no": {
+    "commit": "dd91c4b",
+    "sha256": "d39bcadb7b14b4fc9f74f17060643257e84fd2d4f73837c56f520143507aae98"
+  },
+  "mobilklokke.no": {
+    "commit": "dd91c4b",
+    "sha256": "2878d0febcb80501aecfde9400adb4ce12ff1b6f47305b52ab2d6d91406a2119"
+  },
+  "nocameracrew.com": {
+    "commit": "dd91c4b",
+    "sha256": "96c4949ec87ca1fc396f8ee79f9eb02b709c0631f0888376be3280149341462b"
+  },
+  "robothumanoid.no": {
+    "commit": "dd91c4b",
+    "sha256": "6ab38db46cc1a1ba9037dc7eabd10dce767f570d347abdedebfffe5cd4e4c7f0"
+  },
+  "trafikkskolepris.no": {
+    "commit": "dd91c4b",
+    "sha256": "601110a5159da2dacc25da3fb5adffc3393d787e5a28dd78d57a3fb652451ee0"
+  },
+  "uteromguiden.no": {
+    "commit": "dd91c4b",
+    "sha256": "987e305fd4287136593194d9f003c02ae0546cf6bdfa7cacc21e5e14d551b62b"
+  },
+  "ventilasjonsguiden.no": {
+    "commit": "dd91c4b",
+    "sha256": "b9fd2cb647b865f12f83fb5963cfe02edf3e02ee4401d58b2f70361cedeebcb3"
+  }
+}
